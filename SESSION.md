@@ -1,5 +1,13 @@
 # WINTER PALACE: RESONANCE — Session Instructions
 
+## Working gate (standing — applies to every block and fix)
+
+1. **No quick fixes.** Do not start from the smallest, fastest patch. Identify the cause and the current state first; a symptom is not the task.
+2. **State first.** For any multi-step change, write down the states, the transitions, and the failure states before implementing, and implement against that map.
+3. **Verification before code.** Before changing code, state how the change will be verified (tests, measurement procedure, pass criteria). Declare completion only from executed results, never from expectation.
+4. **No silent band-aids.** If a temporary workaround is unavoidable, mark it as temporary and record the proper fix as an open item in SESSION-LOG.md.
+5. **Two failures = switch.** If the same approach fails twice, change the approach and record the failure cause in SESSION-LOG.md.
+
 Webcam hero action game. The player stands in front of a camera and copies an enemy's pose to steal ("resonate") its ability, holds the pose while an overload gauge rises, then releases it with a big overhead swing for up to 2x damage.
 
 ## Confirmed spec v1.0 (do not expand scope beyond this)
